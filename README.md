@@ -1,4 +1,4 @@
-## Oioi, eja bem vindo ao meu perfil
+## Oioi, seja bem vindo ao meu perfil
 ## Eu sou o Noah Ethan
 📚aluno do curso técnico em desenvolvimento de sistema
 
